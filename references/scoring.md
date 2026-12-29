@@ -27,7 +27,7 @@ Asymmetric to offset sycophancy bias:
 | Correctly conceded a real bug | Matches Skeptic's CONCEDE | +1 |
 | Wrongly conceded a false finding | REJECTED by Referee, Skeptic had conceded | 0 |
 
-The 2x penalty on wrong dismissals is **load-bearing** — it forces the Skeptic to concede when the evidence is clear rather than rubber-stamp dismissals. Published research shows LLMs have up to an 88% sycophancy-dismissal rate when a change is framed as "bug-free" (see SycEval, arXiv 2502.08177). This scoring structure is the counter-measure.
+The 2x penalty on wrong dismissals is **load-bearing** — it forces the Skeptic to concede when the evidence is clear rather than rubber-stamp dismissals. Published research shows LLM reviewers miss more real vulnerabilities when a change is framed as bug-free: in one study, a model's detection fell from 97% to 4%, with much smaller drops in others (see arXiv 2603.18740v2). This scoring structure is the counter-measure.
 
 ## Reproducer
 

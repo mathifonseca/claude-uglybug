@@ -56,7 +56,7 @@ This skill extends that pattern in four ways:
 
 - **Six agents instead of three.** Adds an independent **Reproducer** that re-reads the cited code to catch misquotes before the Referee sees them, plus two **post-game** agents — **Consolidator** (pattern synthesis) and **Hardener** (concrete test + guardrail proposals) — so the session produces prevention artifacts, not just a list of bugs.
 - **Multi-wave with dedup and auto-stop.** Findings from prior waves are passed forward so later waves don't re-surface the same bug. The game auto-terminates when signal degrades (two consecutive clean waves) rather than running on a fixed budget.
-- **Counter-sycophancy as a stated design principle.** The 2x Skeptic penalty is grounded in published research — [SycEval (arXiv 2502.08177)](https://arxiv.org/abs/2502.08177) shows LLMs dismiss up to 88% of known vulnerabilities when code is framed as "bug-free." The scoring asymmetry is the structural counter-measure, not a detail.
+- **Counter-sycophancy as a stated design principle.** The 2x Skeptic penalty is grounded in published research — [one study of LLM security code review (arXiv 2603.18740v2)](https://arxiv.org/abs/2603.18740v2) saw a model's vulnerability detection fall from 97% to 4% when code was framed as bug-free, with much smaller drops in other models. The scoring asymmetry is the structural counter-measure, not a detail.
 - **Resumable + partially-invocable.** State persists in `.uglybug/`, so you can `--resume` a long session, or re-run a single role (e.g. `--role=hardener`) against existing findings without re-hunting.
 
 ## Install
