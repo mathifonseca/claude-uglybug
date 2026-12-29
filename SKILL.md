@@ -9,7 +9,7 @@ argument-hint: "[scope] [--waves=N] [--theme=auth|db|api|...] [--no-consolidator
 
 Run an adversarial bug-hunting game against the current project. Six agents (Hunter, Skeptic, Reproducer, Referee + post-game Consolidator, Hardener) cooperate through structured rebuttal to surface real bugs while keeping false positives low.
 
-**Design principle**: single-agent code review is vulnerable to sycophancy bias (published data shows up to 88% of known vulnerabilities are dismissed when code is framed as "bug-free"). This skill architecturally counters that by forcing every finding through a Skeptic with asymmetric skin-in-the-game, an independent Reproducer that verifies the code, and a Referee that renders the final call.
+**Design principle**: single-agent code review is vulnerable to sycophancy bias (in one study, a model's vulnerability detection fell from 97% to 4% when the code was framed as bug-free; the size of the effect varies widely by model, see arXiv 2603.18740v2). This skill architecturally counters that by forcing every finding through a Skeptic with asymmetric skin-in-the-game, an independent Reproducer that verifies the code, and a Referee that renders the final call.
 
 ## Arguments
 
